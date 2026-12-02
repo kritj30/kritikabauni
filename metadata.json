@@ -1,0 +1,8 @@
+{
+  "name": "Remix Swadishtam — Sweets, Snacks \u0026 North Indian · Indirapuram · Since 2007",
+  "description": "Swadishtam, G.C. Shopics, Mall Road, Ahinsa Khand 2, Indirapuram. Mithai, namkeen, North Indian, Chinese and tandoori since 2007. Order for delivery on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
